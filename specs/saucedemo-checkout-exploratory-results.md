@@ -16,9 +16,10 @@
 - Cart page correctly displays product name, description, price, and quantity.
 - Checkout information page includes required fields: First Name, Last Name, Postal Code.
 - Validation errors are shown for missing fields and prevent continuation.
+- Invalid postal code entries are currently accepted without an error message.
 - Checkout overview page correctly displays selected items, payment info, and totals.
 - Finish button completes the order and displays a confirmation page with a `Back Home` button.
-- Cancel actions return to the cart page as expected.
+- Cancel actions currently return to the inventory page instead of the cart page.
 
 ## Observed UI Behavior
 - The cart review page clearly shows item details and the checkout button.

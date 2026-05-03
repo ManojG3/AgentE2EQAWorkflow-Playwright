@@ -15,7 +15,7 @@
         "run-test-mcp-server"
       ]
     },
-   "github": {
+    "github": {
       "type": "http",
       "url": "https://api.githubcopilot.com/mcp/",
       "headers": {
